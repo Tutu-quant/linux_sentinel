@@ -1,0 +1,19 @@
+
+# Compiled binaries
+linux_sentinel
+process_inspector
+test_process
+*.o
+*.out
+
+# Debug files
+*.core
+core
+
+# IDE and editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
