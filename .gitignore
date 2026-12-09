@@ -1,14 +1,58 @@
 
+# ========================================
+# Linux Sentinel - Git Ignore
+# ========================================
+
 # Compiled binaries
 linux_sentinel
 process_inspector
 test_process
-*.o
+*.exe
 *.out
+*.o
+*.ko
+*.obj
+*.elf
+
+# Build dependencies
+*.d
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled headers
+*.gch
+*.pch
 
 # Debug files
 *.core
 core
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.dwo
+
+# Kernel module build files
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
 
 # IDE and editor
 .vscode/
