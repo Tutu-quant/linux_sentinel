@@ -11,5 +11,6 @@ typedef struct{
 } ProcessInfo;
 
 int is_numeric(const char*name);
+int read_process_info(int pid, ProcessInfo *info);
 
 #endif

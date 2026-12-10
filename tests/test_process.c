@@ -2,13 +2,29 @@
 #include <assert.h>
 #include "process.h"
 
-int main(void){
-	assert(is_numeric("12345") == 1);
-	assert(is_numeric("0") == 1);
-	assert(is_numeric("12abc") == 0);
-	assert(is_numeric("meminfo") == 0);
-	assert(is_numeric("") == 0);
-	assert(is_numeric(NULL) == 0);
+void test_read_process_info(void)
+{
+    ProcessInfo info;
 
-	printf("all test passed\n");
+    int result = read_process_info(1, &info);
+
+    assert(result == 1);
+
+    printf("Process name: %s\n", info.name);
+}
+
+int main(void)
+{
+    printf("================================\n");
+    printf("       LINUX SENTINEL TEST\n");
+    printf("================================\n\n");
+
+    test_is_numeric();
+    test_read_process_info();
+
+    printf("\n================================\n");
+    printf("       ALL TESTS PASSED\n");
+    printf("================================\n");
+
+    return 0;
 }
